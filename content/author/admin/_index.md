@@ -111,3 +111,4 @@ I'm a member of
 
 * Starting from AY2025/2026, I *always* sign my reviews, including those publicly available on [Sci|Post](https://scipost.org/contributor/6156).
 * My work --- including referee reports, responses to referees, recommendation letters and contributions to published papers and preprints --- is written by me without the use of generative AI.
+* If you would like a reference letter, please read my [policy on reference letters](letters/index.html).
